@@ -1,0 +1,61 @@
+<?php
+session_start();
+require_once __DIR__ . '/config/database.php';
+require_once __DIR__ . '/includes/certificate_generator_helper.php';
+
+header('Content-Type: application/json');
+$input = json_decode(file_get_contents('php://input'), true);
+$lecture_id = $input['lecture_id'] ?? null;
+$user_id = $_SESSION['user_id'] ?? null;
+
+if (!$lecture_id || !$user_id) {
+    echo json_encode(['success' => false, 'error' => 'Sessão expirada. Faça login novamente.']);
+    exit;
+}
+
+try {
+    $stmt = $pdo->prepare("SELECT * FROM lectures WHERE id = ?");
+    $stmt->execute([$lecture_id]);
+    $lecture = $stmt->fetch();
+
+    if (!$lecture) {
+        echo json_encode(['success' => false, 'error' => 'Palestra não encontrada.']);
+        exit;
+    }
+
+    // Busca progresso unificado
+    $stmt = $pdo->prepare("SELECT last_watched_seconds FROM access_logs WHERE user_id = ? AND (lecture_id = ? OR resource = ?) ORDER BY last_watched_seconds DESC LIMIT 1");
+    $stmt->execute([$user_id, $lecture_id, $lecture['title']]);
+    $progress = $stmt->fetch();
+
+    $watched = (float)($progress['last_watched_seconds'] ?? 0);
+    $required = ($lecture['duration_minutes'] * 60) * 0.85;
+
+    if ($watched < $required) {
+        echo json_encode([
+            'success' => false, 
+            'error' => "Sistema registrou apenas " . floor($watched/60) . " min. Continue assistindo até atingir " . ceil($required/60) . " min."
+        ]);
+        exit;
+    }
+
+    // Gerar UUID e Inserir
+    $cert_uuid = bin2hex(random_bytes(16));
+    $stmt = $pdo->prepare("INSERT INTO certificates (id, user_id, lecture_id, user_name, lecture_title, speaker_name, duration_hours, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, NOW())");
+    
+    $hours = ceil(($lecture['duration_minutes'] / 60) * 2) / 2; // Arredonda para 0.5h
+    $stmt->execute([
+        $cert_uuid, 
+        $user_id, 
+        $lecture_id, 
+        $_SESSION['user_name'] ?? 'Participante', 
+        $lecture['title'],
+        $lecture['speaker'] ?? '',
+        $hours
+    ]);
+
+    echo json_encode(['success' => true, 'certificate_id' => $cert_uuid]);
+
+} catch (Exception $e) {
+    echo json_encode(['success' => false, 'error' => "Erro interno: " . $e->getMessage()]);
+}

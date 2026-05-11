@@ -1,0 +1,653 @@
+<?php
+/**
+ * editar_radar.php
+ * 
+ * Página exclusiva para edição do conteúdo do Radar T101.
+ * Acessada via link seguro enviado por e-mail.
+ * Após a edição, permite aprovar e publicar o conteúdo.
+ */
+
+require_once __DIR__ . '/config/database.php';
+require_once __DIR__ . '/config/email_config.php';
+require_once __DIR__ . '/config/email.php';
+
+date_default_timezone_set('America/Sao_Paulo');
+session_start();
+
+// Função para exibir página de erro
+function showError($title, $message) {
+    ?>
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title><?php echo htmlspecialchars($title); ?></title>
+        <style>
+            * { margin: 0; padding: 0; box-sizing: border-box; }
+            body { 
+                min-height: 100vh; 
+                background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+                display: flex; 
+                align-items: center; 
+                justify-content: center;
+                font-family: 'Segoe UI', Arial, sans-serif;
+                padding: 20px;
+            }
+            .card {
+                background: rgba(30, 30, 50, 0.9);
+                border: 1px solid rgba(239, 68, 68, 0.4);
+                border-radius: 20px;
+                padding: 50px;
+                max-width: 500px;
+                text-align: center;
+                box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            }
+            .icon { font-size: 64px; margin-bottom: 25px; }
+            h1 { color: #ef4444; font-size: 28px; margin-bottom: 15px; }
+            p { color: rgba(255,255,255,0.7); font-size: 16px; line-height: 1.6; }
+            .btn {
+                display: inline-block;
+                margin-top: 30px;
+                padding: 14px 35px;
+                background: rgba(255,255,255,0.1);
+                border: 1px solid rgba(255,255,255,0.2);
+                border-radius: 50px;
+                color: white;
+                text-decoration: none;
+                font-weight: 600;
+                transition: all 0.3s;
+            }
+            .btn:hover { background: rgba(255,255,255,0.2); }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <div class="icon">⚠️</div>
+            <h1><?php echo htmlspecialchars($title); ?></h1>
+            <p><?php echo htmlspecialchars($message); ?></p>
+            <a href="https://v.translators101.com" class="btn">Voltar ao Site</a>
+        </div>
+    </body>
+    </html>
+    <?php
+    exit;
+}
+
+// ============================================
+// VALIDAÇÃO DO TOKEN OU ACESSO DIRETO (ADMIN)
+// ============================================
+
+$token = $_GET['token'] ?? $_POST['token'] ?? '';
+$directEditId = $_GET['direct_edit'] ?? $_POST['direct_edit'] ?? '';
+$message = '';
+$error = '';
+$tokenData = null;
+$newsletterId = null;
+
+// Modo de edição direta para admins (sem token)
+if (!empty($directEditId) && isset($_SESSION['is_admin']) && $_SESSION['is_admin']) {
+    try {
+        $stmt = $pdo->prepare("
+            SELECT id as newsletter_id, compiled_newsletter, linkedin_content, 
+                   twitter_content, instagram_content, image_prompt, week_number, status
+            FROM weekly_newsletters 
+            WHERE id = ?
+        ");
+        $stmt->execute([$directEditId]);
+        $tokenData = $stmt->fetch(PDO::FETCH_ASSOC);
+        
+        if (!$tokenData) {
+            showError('Newsletter Não Encontrada', 'A newsletter solicitada não existe.');
+        }
+        
+        $newsletterId = $tokenData['newsletter_id'];
+        $tokenData['expires_at'] = date('Y-m-d H:i:s', strtotime('+1 day')); // Fake expiry para não dar erro
+        
+    } catch (Exception $e) {
+        showError('Erro no Sistema', 'Ocorreu um erro ao carregar a newsletter.');
+    }
+} elseif (!empty($token)) {
+    // Modo de edição via token (link do email)
+    try {
+        // Valida o token
+        $stmt = $pdo->prepare("
+            SELECT t.*, n.id as newsletter_id, n.compiled_newsletter, n.linkedin_content, 
+                   n.twitter_content, n.instagram_content, n.image_prompt, n.week_number, n.status
+            FROM radar_approval_tokens t
+            INNER JOIN weekly_newsletters n ON t.newsletter_id = n.id
+            WHERE t.token = ? AND t.action = 'edit'
+        ");
+        $stmt->execute([$token]);
+        $tokenData = $stmt->fetch(PDO::FETCH_ASSOC);
+
+        if (!$tokenData) {
+            showError('Token Inválido', 'Este link de edição não é válido ou não existe.');
+        }
+
+        // Verifica se o token expirou
+        if (strtotime($tokenData['expires_at']) < time()) {
+            showError('Link Expirado', 'Este link de edição expirou. Solicite um novo e-mail de aprovação.');
+        }
+
+        // Verifica se já foi aprovado
+        if ($tokenData['status'] === 'aprovado') {
+            showError('Já Aprovado', 'Esta newsletter já foi aprovada e não pode mais ser editada.');
+        }
+
+        $newsletterId = $tokenData['newsletter_id'];
+        
+    } catch (Exception $e) {
+        showError('Erro no Sistema', 'Ocorreu um erro ao carregar a página de edição.');
+    }
+} else {
+    showError('Acesso Negado', 'Nenhum token de edição ou ID de newsletter foi fornecido.');
+}
+
+try {
+
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $action = $_POST['action'] ?? '';
+        
+        // Salvar alterações
+        if ($action === 'save' || $action === 'save_and_approve') {
+            $compiledNewsletter = $_POST['compiled_newsletter'] ?? '';
+            $linkedinContent = $_POST['linkedin_content'] ?? '';
+            $twitterContent = $_POST['twitter_content'] ?? '';
+            $instagramContent = $_POST['instagram_content'] ?? '';
+            $imagePrompt = $_POST['image_prompt'] ?? '';
+
+            $stmtUpdate = $pdo->prepare("
+                UPDATE weekly_newsletters 
+                SET compiled_newsletter = ?,
+                    linkedin_content = ?,
+                    twitter_content = ?,
+                    instagram_content = ?,
+                    image_prompt = ?
+                WHERE id = ?
+            ");
+            $stmtUpdate->execute([
+                $compiledNewsletter,
+                $linkedinContent,
+                $twitterContent,
+                $instagramContent,
+                $imagePrompt,
+                $newsletterId
+            ]);
+
+            // Recarrega os dados
+            $stmtReload = $pdo->prepare("
+                SELECT id as newsletter_id, compiled_newsletter, linkedin_content, 
+                       twitter_content, instagram_content, image_prompt, week_number, status
+                FROM weekly_newsletters WHERE id = ?
+            ");
+            $stmtReload->execute([$newsletterId]);
+            $tokenData = $stmtReload->fetch(PDO::FETCH_ASSOC);
+
+            $message = 'Alterações salvas com sucesso!';
+
+            // Se for salvar e aprovar, redireciona para aprovar
+            if ($action === 'save_and_approve') {
+                // Gera um novo token de aprovação
+                $tokenApprove = bin2hex(random_bytes(32));
+                $expiresAt = date('Y-m-d H:i:s', strtotime('+7 days'));
+                
+                $stmtNewToken = $pdo->prepare("
+                    INSERT INTO radar_approval_tokens (newsletter_id, token, action, expires_at) 
+                    VALUES (?, ?, 'approve', ?)
+                ");
+                $stmtNewToken->execute([$newsletterId, $tokenApprove, $expiresAt]);
+
+                // Redireciona para aprovação
+                header("Location: aprovar_radar.php?token=" . $tokenApprove);
+                exit;
+            }
+        }
+    }
+
+} catch (Exception $e) {
+    error_log("[Radar Edit] Erro: " . $e->getMessage());
+    showError('Erro no Sistema', 'Ocorreu um erro ao carregar a página de edição.');
+}
+
+// Dados para o formulário
+$newsletter = $tokenData;
+?>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Radar T101 - Semana <?php echo htmlspecialchars($newsletter['week_number']); ?></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(30, 30, 50, 0.8);
+            border: 1px solid rgba(192, 132, 252, 0.3);
+            border-radius: 16px;
+            padding: 25px 30px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .header-title {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .header-title i {
+            font-size: 32px;
+            color: #c084fc;
+        }
+
+        .header-title h1 {
+            font-size: 24px;
+            color: white;
+        }
+
+        .header-title span {
+            font-size: 14px;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Alerts */
+        .alert {
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .alert-success {
+            background: rgba(16, 185, 129, 0.15);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            color: #10b981;
+        }
+
+        .alert-error {
+            background: rgba(239, 68, 68, 0.15);
+            border: 1px solid rgba(239, 68, 68, 0.4);
+            color: #ef4444;
+        }
+
+        /* Cards */
+        .card {
+            background: rgba(30, 30, 50, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .card-title {
+            font-size: 18px;
+            color: #c084fc;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: white;
+        }
+
+        .form-group label small {
+            font-weight: normal;
+            color: rgba(255,255,255,0.5);
+        }
+
+        textarea, input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+            color: white;
+            font-size: 15px;
+            font-family: inherit;
+            resize: vertical;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus, input[type="text"]:focus {
+            outline: none;
+            border-color: #c084fc;
+        }
+
+        .textarea-large {
+            min-height: 400px;
+        }
+
+        .textarea-medium {
+            min-height: 200px;
+        }
+
+        .textarea-small {
+            min-height: 120px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, #c084fc, #8b5cf6);
+            color: white;
+        }
+
+        .btn-success {
+            background: linear-gradient(90deg, #10b981, #059669);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        .btn-warning {
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            color: white;
+        }
+
+        /* Grid */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        /* Footer Actions */
+        .footer-actions {
+            background: rgba(30, 30, 50, 0.95);
+            border: 1px solid rgba(192, 132, 252, 0.3);
+            border-radius: 16px;
+            padding: 25px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            position: sticky;
+            bottom: 20px;
+            margin-top: 20px;
+        }
+
+        .footer-info {
+            color: rgba(255,255,255,0.6);
+            font-size: 14px;
+        }
+
+        .footer-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        /* Character counter */
+        .char-count {
+            font-size: 12px;
+            color: rgba(255,255,255,0.5);
+            text-align: right;
+            margin-top: 5px;
+        }
+
+        /* Preview */
+        .preview-toggle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .preview-btn {
+            padding: 8px 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            color: rgba(255,255,255,0.7);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .preview-btn.active {
+            background: rgba(192, 132, 252, 0.2);
+            border-color: #c084fc;
+            color: #c084fc;
+        }
+
+        .preview-content {
+            background: rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 20px;
+            min-height: 300px;
+            white-space: pre-wrap;
+            display: none;
+        }
+
+        .preview-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form method="POST" id="editForm">
+            <input type="hidden" name="token" value="<?php echo htmlspecialchars($token); ?>">
+            <input type="hidden" name="direct_edit" value="<?php echo htmlspecialchars($directEditId); ?>">
+            
+            <!-- Header -->
+            <div class="header">
+                <div class="header-title">
+                    <i class="fas fa-edit"></i>
+                    <div>
+                        <h1>Editar Radar T101</h1>
+                        <span>Semana <?php echo htmlspecialchars($newsletter['week_number']); ?> | ID #<?php echo $newsletterId; ?></span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <a href="/arquivo_radar_b.php" class="btn btn-secondary">
+                        <i class="fas fa-times"></i> Cancelar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Alerts -->
+            <?php if ($message): ?>
+            <div class="alert alert-success">
+                <i class="fas fa-check-circle"></i>
+                <?php echo htmlspecialchars($message); ?>
+            </div>
+            <?php endif; ?>
+
+            <?php if ($error): ?>
+            <div class="alert alert-error">
+                <i class="fas fa-exclamation-circle"></i>
+                <?php echo htmlspecialchars($error); ?>
+            </div>
+            <?php endif; ?>
+
+            <!-- Main Content -->
+            <div class="card">
+                <h3 class="card-title">
+                    <i class="fas fa-newspaper"></i>
+                    Conteúdo Principal da Newsletter
+                </h3>
+                <div class="form-group">
+                    <label>
+                        Newsletter Compilada
+                        <small>(Este é o conteúdo que será publicado e enviado por e-mail)</small>
+                    </label>
+                    <textarea name="compiled_newsletter" 
+                              id="compiled_newsletter" 
+                              class="textarea-large"
+                              placeholder="Conteúdo da newsletter..."><?php echo htmlspecialchars($newsletter['compiled_newsletter'] ?? ''); ?></textarea>
+                    <div class="char-count">
+                        <span id="charCount">0</span> caracteres
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media Content -->
+            <div class="grid-2">
+                <div class="card">
+                    <h3 class="card-title">
+                        <i class="fab fa-linkedin"></i>
+                        LinkedIn
+                    </h3>
+                    <div class="form-group">
+                        <textarea name="linkedin_content" 
+                                  class="textarea-medium"
+                                  placeholder="Conteúdo para LinkedIn..."><?php echo htmlspecialchars($newsletter['linkedin_content'] ?? ''); ?></textarea>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">
+                        <i class="fab fa-twitter"></i>
+                        Twitter/X
+                    </h3>
+                    <div class="form-group">
+                        <textarea name="twitter_content" 
+                                  class="textarea-medium"
+                                  placeholder="Conteúdo para Twitter..."><?php echo htmlspecialchars($newsletter['twitter_content'] ?? ''); ?></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3 class="card-title">
+                        <i class="fab fa-instagram"></i>
+                        Instagram
+                    </h3>
+                    <div class="form-group">
+                        <textarea name="instagram_content" 
+                                  class="textarea-small"
+                                  placeholder="Conteúdo para Instagram..."><?php echo htmlspecialchars($newsletter['instagram_content'] ?? ''); ?></textarea>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">
+                        <i class="fas fa-image"></i>
+                        Prompt de Imagem
+                    </h3>
+                    <div class="form-group">
+                        <textarea name="image_prompt" 
+                                  class="textarea-small"
+                                  placeholder="Prompt para geração de imagem..."><?php echo htmlspecialchars($newsletter['image_prompt'] ?? ''); ?></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Actions -->
+            <div class="footer-actions">
+                <div class="footer-info">
+                    <i class="fas fa-info-circle"></i>
+                    Última atualização: <?php echo date('d/m/Y H:i'); ?>
+                </div>
+                <div class="footer-buttons">
+                    <button type="submit" name="action" value="save" class="btn btn-secondary">
+                        <i class="fas fa-save"></i> Salvar Rascunho
+                    </button>
+                    <button type="submit" name="action" value="save_and_approve" class="btn btn-success">
+                        <i class="fas fa-check"></i> Salvar e Aprovar
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        // Character counter
+        const textarea = document.getElementById('compiled_newsletter');
+        const charCount = document.getElementById('charCount');
+
+        function updateCharCount() {
+            charCount.textContent = textarea.value.length;
+        }
+
+        textarea.addEventListener('input', updateCharCount);
+        updateCharCount();
+
+        // Confirm before leaving with unsaved changes
+        let formChanged = false;
+        document.getElementById('editForm').addEventListener('change', () => formChanged = true);
+        
+        window.addEventListener('beforeunload', (e) => {
+            if (formChanged) {
+                e.preventDefault();
+                e.returnValue = '';
+            }
+        });
+
+        document.getElementById('editForm').addEventListener('submit', () => formChanged = false);
+    </script>
+</body>
+</html>

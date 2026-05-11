@@ -1,0 +1,491 @@
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: ad4addf7-7b3e-4fc9-b48f-e3c2252001bb
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E15 — Tradutor X Revisor: Uma relação polêmica?' para 'Tradutor X Revisor: Uma relação polêmica?'
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Laura Folgueira' adicionado abaixo do título.
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-10 16:37:40] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-10 16:37:40] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=ad4addf7-7b3e-4fc9-b48f-e3c2252001bb
+[2026-04-10 16:37:41] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-10 16:37:41] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-10 16:37:44] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-10 16:37:44] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_ad4addf7-7b3e-4fc9-b48f-e3c2252001bb.png. É um PNG válido.
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 39690fc5286c8c1418d7a5b22b26125f
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1075.5, Y: 1100).
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S08E23 — Traduzir poesia: uma breve introdução' para 'Traduzir poesia: uma breve introdução'
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Pedro Mohallem' adicionado abaixo do título.
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-11 09:05:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-11 09:05:32] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=39690fc5286c8c1418d7a5b22b26125f
+[2026-04-11 09:05:34] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-11 09:05:34] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-11 09:05:37] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-11 09:05:37] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_39690fc5286c8c1418d7a5b22b26125f.png. É um PNG válido.
+[2026-04-11 09:05:53] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 64f0aba0dd60ac17c6d8cfc147cdd98e
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1075.5, Y: 1100).
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S08E23 — Traduzir poesia: uma breve introdução' para 'Traduzir poesia: uma breve introdução'
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Pedro Mohallem' adicionado abaixo do título.
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-11 09:05:54] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-11 09:05:54] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=64f0aba0dd60ac17c6d8cfc147cdd98e
+[2026-04-11 09:05:55] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-11 09:05:55] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-11 09:05:58] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-11 09:05:58] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_64f0aba0dd60ac17c6d8cfc147cdd98e.png. É um PNG válido.
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 0abbfab82ebb539402ef78b3068726a4
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1075.5, Y: 1100).
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S08E23 — Traduzir poesia: uma breve introdução' para 'Traduzir poesia: uma breve introdução'
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Pedro Mohallem' adicionado abaixo do título.
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-11 09:06:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-11 09:06:10] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=0abbfab82ebb539402ef78b3068726a4
+[2026-04-11 09:06:11] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-11 09:06:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-11 09:06:15] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-11 09:06:15] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_0abbfab82ebb539402ef78b3068726a4.png. É um PNG válido.
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: 3dde6c3a-4b6a-42aa-a780-332db8f35f33
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 1299, Y: 1100).
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Título limpo de 'S09E15 — Tradutor X Revisor: Uma relação polêmica?' para 'Tradutor X Revisor: Uma relação polêmica?'
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Palestrante 'Laura Folgueira' adicionado abaixo do título.
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-15 08:10:13] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-15 08:10:13] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=3dde6c3a-4b6a-42aa-a780-332db8f35f33
+[2026-04-15 08:10:14] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-15 08:10:14] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-15 08:10:18] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-15 08:10:18] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_3dde6c3a-4b6a-42aa-a780-332db8f35f33.png. É um PNG válido.
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: e5aad3dc7354af61e074177110eb51cf
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1384.5, Y: 1100).
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E02 — Descubra o mundo da interpretação forense nos Estados Unidos' para 'Descubra o mundo da interpretação forense nos Estados Unidos'
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Nattalia Paterson' adicionado abaixo do título.
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-15 21:01:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-15 21:01:12] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=e5aad3dc7354af61e074177110eb51cf
+[2026-04-15 21:01:13] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-15 21:01:13] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-15 21:01:17] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-15 21:01:17] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_e5aad3dc7354af61e074177110eb51cf.png. É um PNG válido.
+[2026-04-23 11:12:06] [REPORT_DOWNLOAD] User: 65fe6046-ea18-4875-9dbc-0d262305c419 downloaded report: relatorio_educacao_continuada_65fe6046-ea18-4875-9dbc-0d262305c419_2026-04-23_11-12-06.pdf (pdf)
+[2026-04-27 13:52:47] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: 02161f47-5cb4-48fb-bef5-19ad4696204a
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 1299, Y: 1100).
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Título limpo de 'S09E17 — Saia da toca: Localização também é um jogo social' para 'Saia da toca: Localização também é um jogo social'
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Palestrante 'Jéssica Gubert' adicionado abaixo do título.
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-27 13:52:48] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-27 13:52:48] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=02161f47-5cb4-48fb-bef5-19ad4696204a
+[2026-04-27 13:52:49] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-27 13:52:49] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-27 13:52:52] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-27 13:52:52] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_02161f47-5cb4-48fb-bef5-19ad4696204a.png. É um PNG válido.
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: 6cdc4dbe-58e2-41f8-bce1-b7d4088983dd
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 1299, Y: 1100).
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Título limpo de 'S09E16 — Operação invisível, resultado real' para 'Operação invisível, resultado real'
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Palestrante 'Bruna Contti' adicionado abaixo do título.
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-27 13:52:54] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-27 13:52:54] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=6cdc4dbe-58e2-41f8-bce1-b7d4088983dd
+[2026-04-27 13:52:55] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-27 13:52:55] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-27 13:52:59] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-27 13:52:59] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_6cdc4dbe-58e2-41f8-bce1-b7d4088983dd.png. É um PNG válido.
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: e02d611a-856d-4f9d-87bd-db066909b354
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Título limpo de 'S08E19 — A IA e o futuro da tradução: uma análise do panorama atual e expectativas — Valter Mendes' para 'A IA e o futuro da tradução: uma análise do panorama atual e expectativas — Valter Mendes'
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] O nome 'Valter Mendes' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-27 14:12:45] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-27 14:12:45] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=e02d611a-856d-4f9d-87bd-db066909b354
+[2026-04-27 14:12:46] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-27 14:12:46] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-27 14:12:50] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-27 14:12:50] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_e02d611a-856d-4f9d-87bd-db066909b354.png. É um PNG válido.
+[2026-04-27 14:12:51] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: 7f29f378-6043-4120-8f78-f056cffbbbc1
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Título limpo de 'S08E01 — LinkedIn para Tradutores: O Caminho das Pedras (e os Tiros no Pé) — Karine Souto' para 'LinkedIn para Tradutores: O Caminho das Pedras (e os Tiros no Pé) — Karine Souto'
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] O nome 'Karine Souto' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-27 14:12:52] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-27 14:12:52] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=7f29f378-6043-4120-8f78-f056cffbbbc1
+[2026-04-27 14:12:53] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-27 14:12:53] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-27 14:12:56] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-27 14:12:56] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_7f29f378-6043-4120-8f78-f056cffbbbc1.png. É um PNG válido.
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: 5a3e502a-3eb9-48b2-880f-f9024c557aa7
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Título limpo de 'S02E06 — Transcreation 101 — Ana Carolina Ribeiro' para 'Transcreation 101 — Ana Carolina Ribeiro'
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] O nome 'Ana Carolina Ribeiro' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-27 14:12:58] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-27 14:12:58] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=5a3e502a-3eb9-48b2-880f-f9024c557aa7
+[2026-04-27 14:12:59] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-27 14:12:59] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-27 14:13:03] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-27 14:13:03] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_5a3e502a-3eb9-48b2-880f-f9024c557aa7.png. É um PNG válido.
+[2026-04-28 00:58:40] [REPORT_DOWNLOAD] User: 82943dba-425b-11f1-b7e3-044963174824 downloaded report: relatorio_educacao_continuada_82943dba-425b-11f1-b7e3-044963174824_2026-04-28_00-58-39.pdf (pdf)
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 2d359a18c540082de18748b9c7c44ba1
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S06E44 — O gênero neutro está presente. E você, está no Presente ou no passado? — Thiago Hilger' para 'O gênero neutro está presente. E você, está no Presente ou no passado? — Thiago Hilger'
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] O nome 'Thiago Hilger' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:04:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:04:31] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=2d359a18c540082de18748b9c7c44ba1
+[2026-04-29 17:04:32] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:04:32] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:04:36] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_2d359a18c540082de18748b9c7c44ba1.png. É um PNG válido.
+[2026-04-29 17:04:55] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: fe9fd9db704220f95aad9e578a0906ac
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S08E33 — TDAH, autismo ou altas habilidades? Então, use seus superpoderes na tradução' para 'TDAH, autismo ou altas habilidades? Então, use seus superpoderes na tradução'
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Jacqueline Plaça' adicionado abaixo do título.
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:04:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:04:56] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=fe9fd9db704220f95aad9e578a0906ac
+[2026-04-29 17:04:57] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:04:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:05:00] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:05:00] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_fe9fd9db704220f95aad9e578a0906ac.png. É um PNG válido.
+[2026-04-29 17:05:58] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: cdf0b50e9a2a6a64d4bdf6a7150813b9
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1368, Y: 1100).
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E17 — Saia da toca: Localização também é um jogo social' para 'Saia da toca: Localização também é um jogo social'
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Jéssica Gubert' adicionado abaixo do título.
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:05:59] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:05:59] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=cdf0b50e9a2a6a64d4bdf6a7150813b9
+[2026-04-29 17:06:03] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:06:06] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:06:06] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_cdf0b50e9a2a6a64d4bdf6a7150813b9.png. É um PNG válido.
+[2026-04-29 17:06:25] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: f460e4b8686d11e7d1dda9e01a73e0c9
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S08E34 — Neurodiversidade e poliglotismo' para 'Neurodiversidade e poliglotismo'
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Erick Gibson e Hewdy Lopes' adicionado abaixo do título.
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:06:26] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:06:26] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=f460e4b8686d11e7d1dda9e01a73e0c9
+[2026-04-29 17:06:34] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:06:34] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:06:37] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:06:37] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_f460e4b8686d11e7d1dda9e01a73e0c9.png. É um PNG válido.
+[2026-04-29 17:06:56] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 5c3100a3-8126-4ff0-8173-187d76d9fa83
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E16 — Operação invisível, resultado real' para 'Operação invisível, resultado real'
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Bruna Contti' adicionado abaixo do título.
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:06:57] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:06:57] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=5c3100a3-8126-4ff0-8173-187d76d9fa83
+[2026-04-29 17:06:58] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:06:58] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:07:01] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:07:01] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_5c3100a3-8126-4ff0-8173-187d76d9fa83.png. É um PNG válido.
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 3ee268b4-7a9d-44eb-9c44-f6eb57732446
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E17 — Saia da toca: Localização também é um jogo social' para 'Saia da toca: Localização também é um jogo social'
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Jéssica Gubert' adicionado abaixo do título.
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:07:19] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:07:19] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=3ee268b4-7a9d-44eb-9c44-f6eb57732446
+[2026-04-29 17:07:20] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:07:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:07:23] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:07:23] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_3ee268b4-7a9d-44eb-9c44-f6eb57732446.png. É um PNG válido.
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 3ee268b4-7a9d-44eb-9c44-f6eb57732446
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E17 — Saia da toca: Localização também é um jogo social' para 'Saia da toca: Localização também é um jogo social'
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Jéssica Gubert' adicionado abaixo do título.
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-04-29 17:07:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-04-29 17:07:24] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=3ee268b4-7a9d-44eb-9c44-f6eb57732446
+[2026-04-29 17:07:25] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-04-29 17:07:25] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-04-29 17:07:29] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-04-29 17:07:29] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_3ee268b4-7a9d-44eb-9c44-f6eb57732446.png. É um PNG válido.
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 24fb80f05ff74a3ce72c6bbb742b2e6a
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S05E33 — Tradução de textos de turismo e viagem: características e teoria funcionalista — Sofia Pulici' para 'Tradução de textos de turismo e viagem: características e teoria funcionalista — Sofia Pulici'
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] O nome 'Sofia Pulici' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:04:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:04:12] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=24fb80f05ff74a3ce72c6bbb742b2e6a
+[2026-05-04 09:04:13] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:04:13] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:04:17] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:04:17] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_24fb80f05ff74a3ce72c6bbb742b2e6a.png. É um PNG válido.
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 3d319aa55cd43fc54f36ec1faa6f87fe
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S04E01 — Como é que traduz essa porr@? — Evelise Scapol e Renato Geraldes' para 'Como é que traduz essa porr@? — Evelise Scapol e Renato Geraldes'
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] O nome 'Evelise Scapol e Renato Geraldes' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:04:36] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:04:36] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=3d319aa55cd43fc54f36ec1faa6f87fe
+[2026-05-04 09:04:37] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:04:37] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:04:41] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:04:41] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_3d319aa55cd43fc54f36ec1faa6f87fe.png. É um PNG válido.
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 248e6d50bb4fe67dd40ac49dd7ce1a08
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S09E05 — Branding para Tradutores' para 'Branding para Tradutores'
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'Ivar Panazollo Jr.' adicionado abaixo do título.
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:04:49] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:04:49] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=248e6d50bb4fe67dd40ac49dd7ce1a08
+[2026-05-04 09:04:52] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:04:52] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:04:55] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:04:55] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_248e6d50bb4fe67dd40ac49dd7ce1a08.png. É um PNG válido.
+[2026-05-04 09:05:10] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 8a209007062556716a46c8c307f02a10
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 907.5, Y: 1100).
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S06E47 — Prospecção de Clientes, Networking e Marketing Pessoal para Tradutores Introvertidos — Ivar Panazzolo Junior' para 'Prospecção de Clientes, Networking e Marketing Pessoal para Tradutores Introvertidos — Ivar Panazzolo Junior'
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] O nome 'Ivar Panazzolo Junior' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:05:11] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:05:11] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=8a209007062556716a46c8c307f02a10
+[2026-05-04 09:05:12] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:05:12] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:05:15] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:05:15] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_8a209007062556716a46c8c307f02a10.png. É um PNG válido.
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: a58379f14a47658954a01e7ff26acb39
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1384.5, Y: 1100).
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S08E20 — Além da Língua: Estratégias que Todo Intérprete Precisa Dominar — Manuela Sampaio' para 'Além da Língua: Estratégias que Todo Intérprete Precisa Dominar — Manuela Sampaio'
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] O nome 'Manuela Sampaio' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:05:27] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:05:27] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=a58379f14a47658954a01e7ff26acb39
+[2026-05-04 09:05:28] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:05:28] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:05:31] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:05:31] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_a58379f14a47658954a01e7ff26acb39.png. É um PNG válido.
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 5f91fcd1c55319e061436a03859106ea
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Processando título: 'Quanto vale meu trabalho '
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'William Cassemiro' adicionado abaixo do título.
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:05:43] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:05:43] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=5f91fcd1c55319e061436a03859106ea
+[2026-05-04 09:05:44] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:05:44] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:05:47] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:05:47] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_5f91fcd1c55319e061436a03859106ea.png. É um PNG válido.
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 8fa1edd49dab311133bbdc03bdb21144
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Processando título: 'Quanto vale meu trabalho '
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Palestrante 'William Cassemiro' adicionado abaixo do título.
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:06:03] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:06:03] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=8fa1edd49dab311133bbdc03bdb21144
+[2026-05-04 09:06:04] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:06:04] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:06:07] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:06:07] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_8fa1edd49dab311133bbdc03bdb21144.png. É um PNG válido.
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Iniciando geração de PNG para ID: 7c8a7d4b0a76675cc3f7515463bbaf9f
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Procurando fontes TTF para geração...
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Usando imagettftext para geração.
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Nome do usuário adicionado (X: 1115, Y: 1100).
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Título limpo de 'S06E20 — A importância do networking para o tradutor — Felipe Tomasi' para 'A importância do networking para o tradutor — Felipe Tomasi'
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] O nome 'Felipe Tomasi' já consta no título. A linha 'ministrada por' foi ocultada.
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 09:06:20] [ADMIN] DEBUG: [ADMIN_REGENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 09:06:20] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=7c8a7d4b0a76675cc3f7515463bbaf9f
+[2026-05-04 09:06:21] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 09:06:21] [ADMIN] DEBUG: [ADMIN_REGENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 09:06:24] [ADMIN] DEBUG: [ADMIN_REGENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 09:06:24] [ADMIN] INFO: [ADMIN_REGENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_7c8a7d4b0a76675cc3f7515463bbaf9f.png. É um PNG válido.
+[2026-05-04 10:56:55] [ADMIN] DEBUG: [ADMIN_GENERATE] Iniciando geração de PNG para ID: 469dd1f6-4d98-49e7-9882-98de3b46a7d7
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Conversão UTF-8 aplicada para geração.
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Dimensões do template: Largura=3509, Altura=2481
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Procurando fontes TTF para geração...
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF Bold encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Fonte TTF padrão encontrada em: /home/u335416710/domains/translators101.com/public_html/v/includes/../fonts/DejaVuSans-Bold.ttf
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Usando imagettftext para geração.
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Nome do usuário adicionado (X: 806.5, Y: 1100).
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Processando título: 'Especial #ITD 2020 — T101 Explica memoQ'
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Palestrante 'Val Ivonica' adicionado abaixo do título.
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Duração da palestra adicionada (X: 2000, Y: 1570).
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] Data de emissão adicionada (X: 850, Y: 2330).
+[2026-05-04 10:56:56] [ADMIN] DEBUG: [ADMIN_GENERATE] ID do certificado adicionado (X: 280, Y: 2430).
+[2026-05-04 10:56:56] [ADMIN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=469dd1f6-4d98-49e7-9882-98de3b46a7d7
+[2026-05-04 10:56:57] [ADMIN] DEBUG: QR Code colado na imagem base.
+[2026-05-04 10:56:57] [ADMIN] DEBUG: [ADMIN_GENERATE] QR Code adicionado à imagem durante a geração (X: 2989, Y: 2131, Tamanho: 300).
+[2026-05-04 10:57:00] [ADMIN] DEBUG: [ADMIN_GENERATE] imagepng() retornou SUCESSO. Verificando se o arquivo gerado é um PNG válido.
+[2026-05-04 10:57:00] [ADMIN] INFO: [ADMIN_GENERATE] Certificado PNG gerado e salvo com sucesso em: /home/u335416710/domains/translators101.com/public_html/v/includes/../certificates/certificate_469dd1f6-4d98-49e7-9882-98de3b46a7d7.png. É um PNG válido.
+[2026-05-05 23:26:42] [QR_GEN] DEBUG: URL de verificação gerada: https://v.translators101.com/verificar_certificado.php?id=6bccf93286a3548bd59cddc443f93682
+[2026-05-05 23:26:43] [QR_GEN] DEBUG: QR Code colado na imagem base.
+[2026-05-07 22:23:53] [REPORT_DOWNLOAD] User: 4ad7f040-2a15-11f1-b60d-239dac869b76 downloaded report: relatorio_educacao_continuada_4ad7f040-2a15-11f1-b60d-239dac869b76_2026-05-07_22-23-52.pdf (pdf)

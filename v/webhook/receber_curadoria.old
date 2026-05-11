@@ -1,0 +1,85 @@
+<?php
+// webhook/receber_curadoria.php
+require_once __DIR__ . '/../../config/database.php';
+date_default_timezone_set('America/Sao_Paulo');
+
+$input = file_get_contents('php://input');
+$data = json_decode($input, true);
+
+if (!$data) { 
+    http_response_code(400); 
+    die(json_encode(["error" => "Invalid JSON"])); 
+}
+
+function shortenUrlsInText($text, $pdo) {
+    $pattern = '/\b(?:https?:\/\/|www\.)\S+\b/i';
+    return preg_replace_callback($pattern, function($matches) use ($pdo) {
+        $url = $matches[0];
+        if (strpos($url, 'translators101.com') !== false) return $url;
+        $slug = substr(str_shuffle("0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"), 0, 5);
+        try {
+            $stmt = $pdo->prepare("INSERT INTO link_redirects (slug, original_url) VALUES (?, ?)");
+            $stmt->execute([$slug, $url]);
+            return "https://v.translators101.com/radar/?id=" . $slug;
+        } catch (Exception $e) { return $url; }
+    }, $text);
+}
+
+try {
+    // 1. Higienização e Encurtamento (Removendo Markdown conforme solicitado)
+    // Novo campo exclusivo para a newsletter compilada
+    $compiledNewsletter = shortenUrlsInText(str_replace(['*', '#', '`'], '', $data['compiled_newsletter'] ?? ''), $pdo);
+    
+    // Campo do LinkedIn (pode vir como linkedin_content ou manter compatibilidade com o antigo newsletter_text)
+    $linkedinText = shortenUrlsInText(str_replace(['*', '#', '`'], '', $data['linkedin_content'] ?? $data['newsletter_text'] ?? ''), $pdo);
+    
+    $twitterText = shortenUrlsInText(str_replace(['*', '#', '`'], '', $data['twitter_content'] ?? ''), $pdo);
+    $instaText = str_replace(['*', '#', '`'], '', $data['instagram_content'] ?? '');
+
+    // 2. Salva artigos individuais com marcação de Paywall
+    if (isset($data['articles']) && is_array($data['articles'])) {
+        $stmtArt = $pdo->prepare("INSERT INTO curation_articles (news_source, title, url, summary, week_number) VALUES (?, ?, ?, ?, ?)");
+        $week = date('W');
+        foreach ($data['articles'] as $article) {
+            $source = $article['source'] ?? 'Fonte';
+            $title = $article['title'] ?? 'Sem Título';
+            if (stripos($source, 'Slator') !== false) { $title = "[PAYWALL] " . $title; }
+
+            $stmtArt->execute([
+                $source,
+                $title,
+                $article['url'] ?? '#',
+                $article['summary'] ?? '',
+                $week
+            ]);
+        }
+    }
+
+    // 3. REGISTRO DE TENDÊNCIAS (Trend Spotting)
+    if (isset($data['topicos_chave']) && is_array($data['topicos_chave'])) {
+        $stmtTrend = $pdo->prepare("INSERT INTO market_trends (topic_name) VALUES (?)");
+        foreach ($data['topicos_chave'] as $topico) {
+            $stmtTrend->execute([trim($topico)]);
+        }
+    }
+
+    // 4. Salva Newsletter Semanal
+    if (!empty($linkedinText) || !empty($compiledNewsletter)) {
+        // Atualizado com a nova coluna compiled_newsletter
+        $stmtNews = $pdo->prepare("INSERT INTO weekly_newsletters (week_number, compiled_newsletter, newsletter_content, twitter_content, instagram_content, image_prompt) VALUES (?, ?, ?, ?, ?, ?)");
+        $stmtNews->execute([
+            date('W'), 
+            $compiledNewsletter, 
+            $linkedinText, 
+            $twitterText, 
+            $instaText, 
+            $data['image_prompt'] ?? ''
+        ]);
+    }
+
+    echo json_encode(["status" => "success"]);
+
+} catch (Exception $e) {
+    http_response_code(500);
+    echo json_encode(["status" => "error", "message" => $e->getMessage()]);
+}
